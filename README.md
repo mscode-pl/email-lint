@@ -226,6 +226,13 @@ The repo ships an [Agent Skill](skills/email-lint/SKILL.md) for Claude Code, Cod
 npx skills add mscode-pl/email-lint
 ```
 
+In Claude Code, install it as a plugin from the [MSCode skills marketplace](https://github.com/mscode-pl/agent-skills). The plugin also starts the email-lint MCP server, so there is no separate `claude mcp add` step:
+
+```
+/plugin marketplace add mscode-pl/agent-skills
+/plugin install email-lint@mscode-skills
+```
+
 ## How support is judged
 
 - Each client platform (Gmail on iOS, Outlook on Windows) is judged by the newest version caniemail tested.

@@ -1,0 +1,19 @@
+{
+  "name": "email-lint",
+  "version": "0.2.2",
+  "description": "Review HTML email templates for Outlook, Gmail, Apple Mail and Yahoo support with email-lint and propose fixes in the source. Includes the email-lint MCP server.",
+  "author": {
+    "name": "MSCode",
+    "url": "https://mscode.pl"
+  },
+  "homepage": "https://github.com/mscode-pl/email-lint#readme",
+  "repository": "https://github.com/mscode-pl/email-lint",
+  "license": "MIT",
+  "keywords": ["email", "html-email", "outlook", "caniemail", "react-email", "mjml", "lint"],
+  "mcpServers": {
+    "email-lint": {
+      "command": "npx",
+      "args": ["-y", "@mscode-pl/email-lint", "mcp"]
+    }
+  }
+}
