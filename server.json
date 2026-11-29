@@ -3,7 +3,7 @@
   "name": "io.github.mscode-pl/email-lint",
   "title": "email-lint",
   "description": "Check email HTML against caniemail.com: the CSS and HTML Outlook, Gmail and Apple Mail break.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "repository": {
     "url": "https://github.com/mscode-pl/email-lint",
     "source": "github"
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@mscode-pl/email-lint",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
