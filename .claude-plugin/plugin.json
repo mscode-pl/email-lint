@@ -1,6 +1,6 @@
 {
   "name": "email-lint",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Review HTML email templates for Outlook, Gmail, Apple Mail and Yahoo support with email-lint and propose fixes in the source. Includes the email-lint MCP server.",
   "author": {
     "name": "MSCode",
