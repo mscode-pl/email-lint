@@ -13,7 +13,7 @@
   "mcpServers": {
     "email-lint": {
       "command": "npx",
-      "args": ["-y", "@mscode-pl/email-lint", "mcp"]
+      "args": ["-y", "--@mscode-pl:registry=https://registry.npmjs.org", "@mscode-pl/email-lint", "mcp"]
     }
   }
 }
